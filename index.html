@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini’s Werkstatt | Hair Salon Tornesch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --black: #1a1a1a;
+            --white: #ffffff;
+            --light-gray: #f9f9f9;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--white);
+            color: var(--black);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 1px;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--black);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1974&auto=format&fit=crop') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        /* Buttons */
+        .btn-whatsapp {
+            background-color: var(--gold);
+            color: var(--white);
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-block;
+            border: 2px solid var(--gold);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: transparent;
+            color: var(--gold);
+        }
+
+        /* Sections General */
+        section {
+            padding: 100px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: var(--gold);
+            margin: 15px auto;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            padding: 40px;
+            background: var(--light-gray);
+            text-align: center;
+            border-bottom: 3px solid transparent;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-10px);
+        }
+
+        .service-card i {
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        /* Pricing Table */
+        .pricing-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .price-item span:last-child {
+            font-weight: 600;
+            color: var(--gold);
+        }
+
+        /* Contact */
+        .contact-info {
+            text-align: center;
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 20px;
+        }
+
+        .contact-info p {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            color: #777;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            section { padding: 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">Mini’s <span>Werkstatt</span></a>
+        <div class="nav-links">
+            <a href="#services" style="text-decoration:none; color:var(--black); margin-left:20px;">Services</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Mini’s Werkstatt</h1>
+        <p>Exzellenz in Schnitt & Farbe</p>
+        <a href="https://wa.me/491760000000" class="btn-whatsapp">Termin via WhatsApp</a>
+    </header>
+
+    <section id="services">
+        <h2 class="section-title">Unsere Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Schnitt</h3>
+                <p>Präzise Haarschnitte, die Ihre Persönlichkeit unterstreichen.</p>
+            </div>
+            <div class="service-card">
+                <h3>Coloring</h3>
+                <p>Von Balayage bis Glossing – strahlende Farben nach Maß.</p>
+            </div>
+            <div class="service-card">
+                <h3>Styling</h3>
+                <p>Perfektes Finish für Ihren besonderen Anlass oder den Alltag.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" style="background-color: var(--light-gray);">
+        <h2 class="section-title">Preise</h2>
+        <div class="pricing-container">
+            <div class="price-item">
+                <span>Damen Haarschnitt (Waschen/Schneiden/Föhnen)</span>
+                <span>ab 45€</span>
+            </div>
+            <div class="price-item">
+                <span>Herren Haarschnitt</span>
+                <span>ab 25€</span>
+            </div>
+            <div class="price-item">
+                <span>Ansatzfarbe</span>
+                <span>ab 35€</span>
+            </div>
+            <div class="price-item">
+                <span>Balayage / Highlights</span>
+                <span>ab 85€</span>
+            </div>
+            <div class="price-item">
+                <span>Styling / Hochstecken</span>
+                <span>ab 30€</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-info">
+        <h2 class="section-title" style="color: white;">Kontakt</h2>
+        <p><strong>Telefon:</strong> +49 (0) 176 0000000</p>
+        <p><strong>Adresse:</strong> Hauptstraße 12, 25436 Tornesch</p>
+        <p><strong>Öffnungszeiten:</strong> Di - Sa nach Vereinbarung</p>
+        <div style="margin-top: 30px;">
+            <a href="https://wa.me/491760000000" class="btn-whatsapp">Jetzt anfragen</a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Mini’s Werkstatt Tornesch. Alle Rechte vorbehalten.
+    </footer>
+
+    <script>
+        // Smooth Scrolling logic
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple Fade-in effect on Scroll
+        window.addEventListener('scroll', () => {
+            const cards = document.querySelectorAll('.service-card');
+            cards.forEach(card => {
+                const cardTop = card.getBoundingClientRect().top;
+                if(cardTop < window.innerHeight - 100) {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
